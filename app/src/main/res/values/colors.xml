@@ -1,0 +1,15 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <color name="primary">#0B63B0</color>
+    <color name="primary_dark">#084A86</color>
+    <color name="aqua">#29B6E8</color>
+    <color name="water_light">#D6EEFB</color>
+    <color name="background">#F4FAFE</color>
+    <color name="surface">#FFFFFF</color>
+    <color name="outline">#B9D3E6</color>
+    <color name="text_dark">#12304A</color>
+    <color name="text_muted">#4F6B80</color>
+    <color name="leaf">#2E9E6B</color>
+    <color name="sun">#F2A900</color>
+    <color name="white">#FFFFFF</color>
+</resources>

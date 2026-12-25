@@ -1,0 +1,5 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <!-- Shorter waves so the splash text stays readable in landscape -->
+    <dimen name="wave_height">56dp</dimen>
+</resources>

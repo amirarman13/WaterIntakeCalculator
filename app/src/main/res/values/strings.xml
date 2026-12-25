@@ -1,0 +1,63 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">Daily Water Intake Calculator</string>
+    <string name="toolbar_title">Water Intake Calculator</string>
+
+    <!-- Screen 1: Splash -->
+    <string name="splash_description">Estimate how much water you need each day based on your body weight.</string>
+    <string name="get_started">Get Started</string>
+
+    <!-- Screen 2: Personal Information -->
+    <string name="personal_title">Personal Information</string>
+    <string name="personal_subtitle">Please enter your details to continue.</string>
+    <string name="label_name">Name</string>
+    <string name="label_age">Age</string>
+    <string name="label_age_years">Age (years)</string>
+    <string name="start">START</string>
+
+    <!-- Screen 3: Input and Calculate -->
+    <string name="input_title">Enter Calculation Details</string>
+    <string name="input_subtitle">Provide your weight and activity level.</string>
+    <string name="label_weight">Weight</string>
+    <string name="label_weight_kg">Weight (kg)</string>
+    <string name="label_activity">Activity Level</string>
+    <string name="level_low">Low</string>
+    <string name="level_moderate">Moderate</string>
+    <string name="level_high">High</string>
+    <string name="option_low"><b>Low</b>\n<small>Light activity (e.g. study, office work)</small></string>
+    <string name="option_moderate"><b>Moderate</b>\n<small>Regular activity (e.g. walking, cycling)</small></string>
+    <string name="option_high"><b>High</b>\n<small>Intense activity (e.g. sports, training)</small></string>
+    <string name="calculate">CALCULATE</string>
+    <string name="logout">LOGOUT</string>
+    <string name="go_back">Go back</string>
+
+    <!-- Screen 4: Result -->
+    <string name="result_title">Your Daily Water Intake</string>
+    <string name="result_heading">Estimated Water Intake</string>
+    <plurals name="value_age">
+        <item quantity="one">%1$d year</item>
+        <item quantity="other">%1$d years</item>
+    </plurals>
+    <string name="value_weight">%1$s kg</string>
+    <string name="value_ml">%1$s ml</string>
+    <string name="value_litres">= %1$s litres per day</string>
+    <string name="recommendation_title">Hydration Recommendation</string>
+    <plurals name="tip_amount">
+        <item quantity="one">Drink about %1$s litres a day, around %2$d glass of 250 ml.</item>
+        <item quantity="other">Drink about %1$s litres a day, around %2$d glasses of 250 ml.</item>
+    </plurals>
+    <string name="tip_spread">Spread your intake throughout the day.</string>
+    <string name="tip_low">Keep a bottle at your desk as a reminder to drink.</string>
+    <string name="tip_moderate">Drink before and after your walk or ride.</string>
+    <string name="tip_high">Drink extra during sports, training and hot weather.</string>
+    <string name="disclaimer">Estimate for assignment practice only. Not medical advice.</string>
+    <string name="back">BACK</string>
+
+    <!-- Toast messages -->
+    <string name="error_name_empty">Please enter your name</string>
+    <string name="error_age_empty">Please enter your age</string>
+    <string name="error_age_invalid">Age must be between 1 and %1$d</string>
+    <string name="error_weight_empty">Please enter your weight</string>
+    <string name="error_weight_invalid">Weight must be more than 0 and up to %1$d kg</string>
+    <string name="error_activity_empty">Please select an activity level</string>
+</resources>
